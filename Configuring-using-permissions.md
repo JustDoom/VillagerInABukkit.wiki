@@ -1,5 +1,7 @@
 As of Villager In A Bukkit 1.2.0 the config options `villager`, `zombie-villager`, `wandering-trader`, `disable-bucket-use-on-disable` and `harm-reputation` have all been deprecated and will be removed in a future update. They are being replaced with permissions instead. Please switch ASAP.
 
+It is recommended to use [LuckPerms](https://luckperms.net/) to configure the plugin with.
+
 `villager` has been replaced with the permission `villagerinabucket.villager.pickup` which is given to all players by default.
 
 `zombie-villager` has been replaced with the permission `villagerinabucket.zombie-villager.pickup` which is given to all players by default.
